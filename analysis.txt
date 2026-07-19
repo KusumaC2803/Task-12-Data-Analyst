@@ -1,0 +1,35 @@
+Executive Dashboard Analysis
+
+Dataset:
+Sample Superstore Dataset
+
+Objective:
+The objective of this project is to build an executive dashboard that displays important business metrics in one place.
+
+Steps Performed:
+1. Loaded the dataset using pandas.
+2. Converted the Order Date column into datetime format.
+3. Checked the dataset for missing values.
+4. Added filters for Region, Category and Segment.
+5. Calculated key performance indicators:
+   - Total Sales
+   - Total Profit
+   - Total Orders
+   - Average Sales
+6. Created visualizations:
+   - Sales by Category
+   - Profit by Region
+   - Monthly Sales Trend
+   - Top 10 Products by Sales
+7. Displayed the last updated time.
+8. Added a dataset preview.
+9. Handled the case when no data matches the selected filters.
+
+Insights:
+- Technology category has high sales.
+- Some regions generate more profit than others.
+- Monthly sales vary throughout the year.
+- A few products contribute significantly to overall sales.
+
+Conclusion:
+The dashboard provides an easy way to understand business performance and helps users explore the data using filters.
